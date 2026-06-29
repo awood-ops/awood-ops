@@ -37,4 +37,4 @@ Cloud & DevOps engineer based in York, UK. Working mostly in Azure — infrastru
 
 ---
 
-→ [github.com/awood-ops](https://github.com/awood-ops)
+→ [awood.tech](https://awood.tech) · [github.com/awood-ops](https://github.com/awood-ops)
